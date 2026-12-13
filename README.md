@@ -1,2 +1,2 @@
 # mattbarker.me
-This used to be my personal website. Nowadays, I'm running on Squarespace. Check out [mattbarkerdotmenotdotyou.me](mattbarkerdotmenotdotyou.me).
+This used to be my personal website. Nowadays, I'm running on Squarespace. Check out [mattbarker.me](mattbarker.me).
